@@ -1,0 +1,4 @@
+PySide6>=6.10,<7
+beautifulsoup4>=4.13,<5
+certifi>=2025.8.3; sys_platform == "win32"
+publicsuffixlist>=1,<2
